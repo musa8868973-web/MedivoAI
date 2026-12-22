@@ -1,0 +1,115 @@
+.appt-preview-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.appt-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-offwhite);
+}
+
+.appt-preview-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.appt-icon-teal {
+  color: var(--color-teal-dark);
+  flex-shrink: 0;
+}
+
+.appt-preview-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.appt-preview-sub {
+  font-size: 0.72rem;
+  color: var(--color-slate-500);
+}
+
+.appt-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.appt-row {
+  display: grid;
+  grid-template-columns: 92px 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.appt-row:last-child {
+  border-bottom: none;
+}
+
+.appt-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  white-space: nowrap;
+}
+
+.appt-patient {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.appt-detail {
+  font-size: 0.75rem;
+  color: var(--color-slate-600);
+}
+
+.appt-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-confirmed {
+  background-color: var(--color-teal-light);
+  color: var(--color-teal-dark);
+}
+
+.status-reminder {
+  background-color: var(--color-navy-50);
+  color: var(--color-navy);
+}
+
+.status-handover {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+@media (max-width: 520px) {
+  .appt-row {
+    grid-template-columns: 1fr auto;
+    gap: var(--space-2);
+  }
+  .appt-time {
+    grid-column: 1 / -1;
+  }
+}
